@@ -1,0 +1,38 @@
+[
+  {
+    "ticket_id": "TKT-1001",
+    "title": "Laptop cannot connect to office Wi-Fi",
+    "description": "The laptop disconnects from the office wireless network every few minutes.",
+    "category": "network",
+    "priority": "high",
+    "status": "in_progress",
+    "created_at": "2026-11-20T09:30:00+00:00"
+  },
+  {
+    "ticket_id": "TKT-1002",
+    "title": "Request access to finance dashboard",
+    "description": "I need read-only access to the finance dashboard for month-end reporting.",
+    "category": "access",
+    "priority": "medium",
+    "status": "open",
+    "created_at": "2026-11-21T11:15:00+00:00"
+  },
+  {
+    "ticket_id": "TKT-1003",
+    "title": "Network issue for EMP003",
+    "description": "Employee EMP003 reported a network connectivity issue that needs immediate investigation.",
+    "category": "network",
+    "priority": "high",
+    "status": "open",
+    "created_at": "2026-12-03T15:51:56.058072+00:00"
+  },
+  {
+    "ticket_id": "TKT-1004",
+    "title": "EMP004 \u2013 Unable to access project folder",
+    "description": "Employee EMP004 is unable to access the project folder needed for their work.",
+    "category": "access",
+    "priority": "medium",
+    "status": "open",
+    "created_at": "2026-12-03T15:53:35.735177+00:00"
+  }
+]
